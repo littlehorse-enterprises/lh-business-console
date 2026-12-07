@@ -9,7 +9,7 @@
     "test": "tsx --test"
   },
   "dependencies": {
-    "@hookform/resolvers": "^5.0.1",
+    "@hookform/resolvers": "^5.2.2",
     "@littlehorse-enterprises/ui-library": "1.1.0",
     "@littlehorse-enterprises/user-tasks-bridge-api-client": "workspace:*",
     "@opentelemetry/api": "^1.9.0",
@@ -40,7 +40,7 @@
     "sharp": "^0.35.5",
     "sonner": "^2.0.8",
     "swr": "^2.3.3",
-    "zod": "^3.25.20"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.7",
